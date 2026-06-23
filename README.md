@@ -1,4 +1,4 @@
-# Hi 👋, I'm TUhin
+# Hi 👋, I'm Tuhin
 
 ### 🚀 Python AI Developer | Frontend Developer | Tech Enthusiast
 
